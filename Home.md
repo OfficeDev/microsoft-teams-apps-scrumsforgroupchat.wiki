@@ -24,8 +24,8 @@ https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/StartSc
 
       - [Cost estimate](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Cost-Estimates)
 
-*- Deploying the app
+- Deploying the app
 
-** - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Deployment-Guide)
+     - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Deployment-Guide)
 
-** - [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Troubleshooting)
+     - [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Troubleshooting)
