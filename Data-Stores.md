@@ -8,7 +8,7 @@
 
 All these resources are created in your Azure subscription. None are hosted directly by Microsoft.
 # [](/wiki/Datastore#storage-account)Storage account
-# [](/wiki/Datastore#configurationinfo-table)Scrum Table
+## [](/wiki/Datastore#configurationinfo-table)Scrum Table
 The **Scrum** table stores the conversation state like conversation id, members in group chat, scrum activity status, etc. The table has following rows :
 
  Attribute | Comment |
