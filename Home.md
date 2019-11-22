@@ -15,14 +15,14 @@ The bot works best in typical corporate workforce scenarios, where the team memb
 
 An end-user interacting with Scrum Status Bot:
 Start a Scrum
-https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/StartScrum.jpg
+![Start Scrum](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/StartScrum.jpg)
   
 
 - [Solution overview](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Solution-Overview)
 
-      - [Data stores](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Data-Stores)
+     - [Data stores](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Data-Stores)
 
-      - [Cost estimate](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Cost-Estimates)
+     - [Cost estimate](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Cost-Estimates)
 
 - Deploying the app
 
