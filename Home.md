@@ -1,8 +1,9 @@
 **Scrum Status Bot**
 
-Chatbots are an easy way to provide answers to frequently asked questions by users. However, most chatbots fail to engage with users in meaningful way because there is no human in the loop when the chatbot fails. Scrum Status Bot is a conversational interface in Group(1:many) scope for end-users.
+Scrum Status bot is a simple scrum assistant bot that will enable users to run asynchronous stand-up meetings and provide and easy way for the users to share their daily updates. It is designed to work in Teams group chats and all the members can contribute to the scrum. One can start and end a scrum and can view the updates made by others in a running scrum.
+Scrum Status Bot is a conversational interface in Group(1:many) scope for end-users.
 
-The user can use the Scrum Status Bot for below mentioned functions- 
+The user can use the Scrum Status Bot to perform the following functions- 
 - Start a scrum
 - End a running scrum
 - Provide updates to a running scrum
@@ -10,15 +11,21 @@ The user can use the Scrum Status Bot for below mentioned functions-
 
 **Applicable scenarios:** 
 
-Scrum Status Bot works really well for daily scrum call happening throughout the projects and helps members of the group updated.
+The bot works best in typical corporate workforce scenarios, where the team members are not confined to a specific geographic region, span across multiple time zones and are more diverse and remote in nature. Most often than not, in such cases it is difficult for all the members within a team to get together in a room daily and share their updates.
+
+An end-user interacting with Scrum Status Bot:
+Start a Scrum
+https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/StartScrum.jpg
   
 
-- [Solution overview](/wiki/SolutionOverview)
+- [Solution overview](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Solution-Overview)
 
-- [Data stores](/wiki/Datastore)
+      - [Data stores](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Data-Stores)
 
-- [Cost estimate](/wiki/costestimates)
+      - [Cost estimate](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Cost-Estimates)
 
-- [Deployment guide](/wiki/DeployementGuide)
+-   Deploying the app
 
-- [Troubleshooting](/wiki/troubleshooting)
+      - [Deployment guide](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Deployment-Guide)
+
+      - [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Troubleshooting)
