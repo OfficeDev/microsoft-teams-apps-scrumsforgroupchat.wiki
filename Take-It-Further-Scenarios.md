@@ -31,12 +31,3 @@ Link scrum status bot with DevOps platform like Azure DevOps, GitHub, Jira, etc.
 
 **Pros:** 
 - Code extensibility 
-
-## Scenario 4 
-
-Auto initiate scrum using logic apps 
-
-**Suggested Solution:** Microsoft logic app can trigger the scrum at given frequency and give a nudge to team to enter scrum details. 
-
-**Pros:** 
-- Minimal code changes
