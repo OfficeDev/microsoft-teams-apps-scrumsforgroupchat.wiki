@@ -2,9 +2,7 @@
 
 Scrum retrospective to be carried out using Scrum Status bot.
 
-**Suggested Solution:** 
-
-Implement the feature to trigger a retrospective meeting which will be triggered using a command explicitly or initiated automatically on every sprint end and can be made to work in the following manner
+**Suggested Solution:** Implement the feature to trigger a retrospective meeting which will be triggered using a command explicitly or initiated automatically on every sprint end and can be made to work in the following manner
 - Users will mark the current sprint start and end dates and assign a scrum master through an adaptive card/task module
 - Once the sprint end date is elapsed, on the next working day the bot can initiate the retrospective meeting automatically or explicitly through a command
 - The scrum master can capture retrospective details using an adaptive card/task module
@@ -23,7 +21,7 @@ Extend the bot to be used in a teams scope.
 **Suggested Solution:** The bot code can be changed to enable support in a teams channel instead or in addition to group chats.
 
 **Pros:** 
-- Minimal code changes.
+- Minimal code changes
 
 ## Scenario 3 
 
