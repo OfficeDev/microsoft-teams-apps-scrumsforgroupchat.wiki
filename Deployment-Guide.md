@@ -33,16 +33,16 @@ Register one Azure AD applications in your tenant's directory
     -   **Supported account types**: Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)"
     -   Leave the "Redirect URI" field blank.
 
-![Azure AD App registration](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Images/multitenant_app_creation.PNG)
+![Azure AD App registration](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/multitenant_app_creation.PNG)
 
 3.  Click on the "Register" button.
 4.  When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Images/azure-config-app-step3.PNG)
+![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/azure-config-app-step3.PNG)
 
 5.  On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description (Name of the secret) for the secret and select an expiry time (As per the requirement). Click "Add".
 
-![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Images/multitenant_app_secret.PNG)
+![Azure AD Overview page](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/multitenant_app_secret.PNG)
 
 6.  Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -58,7 +58,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1.  Click on the "Deploy to Azure" button below.
 
-[![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Images/AzureDeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-scrumstatus%2Fmaster%2FDeployment%2Fazuredeploy.json)
+[![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/AzureDeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-scrumstatus%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 2.  When prompted, log in to your Azure subscription.
 3.  Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
@@ -111,7 +111,7 @@ Create Teams app package: to install in group chat.
 
 4.  Change the <> placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
 5.  In the "validDomains" section, replace the <> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "scrumstatusbot" as the base name, change the placeholder to scrumstatusbot.azurewebsites.net.
-![Image5](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Images/ManifestUI.png)
+![Image5](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/ManifestUI.png)
 
 6.  Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
 
