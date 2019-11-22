@@ -28,3 +28,15 @@ Extend the bot to be used in a teams scope.
 Link scrum status bot with DevOps platform like Azure DevOps, GitHub, Jira, etc. 
 
 **Suggested Solution:** Extend the existing implementation of update scrum further by connecting your DevOps platform. Once the scrum is submitted the records will directly be saved into the DevOps scrum board. 
+
+**Pros:** 
+- Code extensibility 
+
+## Scenario 4 
+
+Auto initiate scrum using logic apps 
+
+**Suggested Solution:** Microsoft logic app can trigger the scrum at given frequency and give a nudge to team to enter scrum details. 
+
+**Pros:** 
+- Minimal code changes
