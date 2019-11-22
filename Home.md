@@ -14,7 +14,8 @@ The user can use the Scrum Status Bot to perform the following functions-
 The bot works best in typical corporate workforce scenarios, where the team members are not confined to a specific geographic region, span across multiple time zones and are more diverse and remote in nature. Most often than not, in such cases it is difficult for all the members within a team to get together in a room daily and share their updates.
 
 An end-user interacting with Scrum Status Bot:
-Start a Scrum
+
+**Start a Scrum**
 ![Start Scrum](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/StartScrum.jpg)
   
 
