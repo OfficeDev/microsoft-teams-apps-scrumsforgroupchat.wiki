@@ -15,18 +15,9 @@ The `Activity` event:
 The `UserActivity` event:
 
 -   Basic activity info: `ActivityId`, `ActivityType`, `Event Name`
--   Context of how it was invoked: `ConversationType`, `TeamId`
+-   Context of how it was invoked: `ConversationType`, `ConversationId`
 
-From this information you can calculate key metrics:
+`Trace` logs keeps the track of application events and also logs the user activities. 
 
--   How many group chats have the Scrum Status Bot?
-
-The `Exceptions` event:
-
--   Fetch data from storage error logging if any exception.
--   Save data to storage error logging if any exception.
-
-The `customEvents` event:
-
--   Start scrum event
--   End scrum event
+`Exceptions` logs keeps the records of exceptions tracked in the application. 
+ 
