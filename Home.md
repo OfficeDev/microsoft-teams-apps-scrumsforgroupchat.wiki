@@ -15,9 +15,13 @@ The bot works best in typical corporate workforce scenarios, where the team memb
 
 An end-user interacting with Scrum Status Bot:
 
-**Start a Scrum**
+**Add Updates when a scrum is active**
 ![Start Scrum](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/StartScrum.jpg)
-  
+![Update Details](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/UpdateScrum.jpg)
+
+**View details updated by you and others**
+![View Details](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/ViewDetails.jpg)
+
 
 - [Solution overview](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/Solution-Overview)
 
