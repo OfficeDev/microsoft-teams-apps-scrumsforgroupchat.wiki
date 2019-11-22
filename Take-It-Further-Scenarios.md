@@ -25,4 +25,6 @@ Extend the bot to be used in a teams scope.
 
 ## Scenario 3 
 
-Extend bot to save scrum details in DevOps platform
+Link scrum status bot with DevOps platform like Azure DevOps, GitHub, Jira, etc. 
+
+**Suggested Solution:** Extend the existing implementation of update scrum further by connecting your DevOps platform. Once the scrum is submitted the records will directly be saved into the DevOps scrum board. 
