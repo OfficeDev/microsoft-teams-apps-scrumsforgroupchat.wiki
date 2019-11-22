@@ -122,4 +122,4 @@ Create Teams app package: to install in group chat.
 
 1.  If your tenant has sideloading apps enabled, you can install your app by following the instructions [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
 2.  You can also upload it to your tenant's app catalog, so that it can be available for everyone in your tenant to install. See [here](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams)
-3.   Install the scrum status bot (the Scrum.zip package) to your group chat.
+3.   Install the scrum status bot (the ScrumStatusBot.zip package) to your group chat.
