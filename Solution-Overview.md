@@ -1,5 +1,5 @@
 
-![Architecture Image](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/architecture_overview.png)
+![Architecture Image](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/architecture_overview.PNG)
 
 **Bot Technical Details**
 
