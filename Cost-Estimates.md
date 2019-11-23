@@ -19,7 +19,7 @@ The recommended SKUs for a production environment are:
 **Table data operations**:
 
 -   Bot
-    -   (number of group chats * number of start/end scrum * number of days/month)  =  500 * 10 * 31 = 1,55,000 storage operations per month
+    -   (number of group chats * number of start/end scrum * number of days/month)  =  500 * 10 * 31 = 155,000 storage operations per month
 
 ## [](/wiki/costestimate#estimated-cost)Estimated cost
 
