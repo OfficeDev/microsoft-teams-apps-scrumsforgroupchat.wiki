@@ -27,16 +27,16 @@ The recommended SKUs for a production environment are:
 
 Prices were taken from the  [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/)  on 15 November 2019, for the West US 2 region.
 
-Use the  [Azure Pricing Calculator](https://azure.com/e/4ce8461223f440cf93db7760868fabcf)  to model different service tiers and usage patterns.
+Use the  [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/#monitor7ca7bef2-5e5b-4bb1-b45b-f05581a0d51e) to model different service tiers and usage patterns.
 
 
 |  Resource |  Tier |  Load |  Monthly price |   
 |---|---|---|---|
-|  Storage account (Table)| Standard_LRS|< 1GB data, 1,60,000 operations|  $0.05 + $0.01 = $0.06 |
+|  Storage account (Table)| Standard_LRS| upto 1GB data, 160,000 operations|  $0.10 |
 |  Bot Channels Registration | F0  |  N/A | Free  |
 |Application Insights (Bot)||< 5GB data|(free up to 5 GB)|
-|App Service Plan|S1|744 hours|$74.40|
-|**Total**|||**$74.46**|
+|App Service Plan|S1|1 month|$73.00 |
+|**Total**|||**$73.10**|
 
 
 
