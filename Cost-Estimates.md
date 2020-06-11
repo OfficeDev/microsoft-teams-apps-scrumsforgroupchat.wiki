@@ -2,7 +2,7 @@
 
 The estimate below assumes:
 
--   Scrum Status bot is installed in ~500 group chats
+-   Scrums for Group Chat is installed in ~500 group chats
 -   1 scrum is running each day in each group chat 
 
 ## [](/wiki/costestimate#sku-recommendations)SKU recommendations

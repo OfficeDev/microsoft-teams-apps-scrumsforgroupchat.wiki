@@ -1,9 +1,9 @@
 
 ![Architecture Image](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/Scrum_Arch_Diagram.png)
 
-**Bot Technical Details**
+**App Technical Details**
 
-The bot is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0) and [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1)
+The app is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0) and [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1)
 
 **Bot Commands**
 

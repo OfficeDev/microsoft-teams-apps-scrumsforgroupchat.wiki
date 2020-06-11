@@ -1,6 +1,6 @@
 ## Scenario 1
 
-Scrum retrospective to be carried out using Scrum Status bot.
+Scrum retrospective to be carried out using Scrums for Group Chat.
 
 **Suggested Solution:** Implement the feature to trigger a retrospective meeting which will be triggered using a command explicitly or initiated automatically on every sprint end and can be made to work in the following manner
 - Users will mark the current sprint start and end dates and assign a scrum master through an adaptive card/task module
@@ -25,7 +25,7 @@ Extend the bot to be used in a teams scope.
 
 ## Scenario 3 
 
-Link scrum status bot with DevOps platform like Azure DevOps, GitHub, Jira, etc. 
+Link Scrums for Group Chat with DevOps platform like Azure DevOps, GitHub, Jira, etc. 
 
 **Suggested Solution:** Extend the existing implementation of update scrum further by connecting your DevOps platform. Once the scrum is submitted the records will directly be saved into the DevOps scrum board. 
 

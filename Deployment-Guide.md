@@ -26,7 +26,7 @@ Register one Azure AD applications in your tenant's directory
     
 2.  Click on "New registration", and create an Azure AD application.
     
-    -   **Name**: The name of your Teams app - if you are following the template for a default deployment, we recommend "Scrum Status Bot".
+    -   **Name**: The name of your Teams app - if you are following the template for a default deployment, we recommend "ScrumsforGroupChat".
     -   **Supported account types**: Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)"
     -   Leave the "Redirect URI" field blank.
 
@@ -91,8 +91,8 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 12.  Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
 13.  Once the deployment has finished, you would be directed to a page that has the following fields:
 
--   BotId - This is the Microsoft Application ID for the Scrum Status Bot.
--   AppDomain - This is the base domain for the Scrum Status Bot.
+-   BotId - This is the Microsoft Application ID for the Scrums for Group Chat.
+-   AppDomain - This is the base domain for the Scrums for Group Chat.
 
 **Step 3: Create the Teams app packages**
 
@@ -119,4 +119,4 @@ Create Teams app package: to install in group chat.
 
 1.  If your tenant has sideloading apps enabled, you can install your app by following the instructions [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
 2.  You can also upload it to your tenant's app catalog, so that it can be available for everyone in your tenant to install. See [here](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams)
-3.   Install the scrum status bot (the ScrumStatusBot.zip package) to your group chat.
+3.   Install the Scrums for Group Chat (the ScrumsforGroupChat.zip package) to your group chat.
