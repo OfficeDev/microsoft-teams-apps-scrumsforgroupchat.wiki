@@ -30,17 +30,17 @@ Register one Azure AD applications in your tenant's directory
     -   **Supported account types**: Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)"
     -   Leave the "Redirect URI" field blank.
 
-       [[/Images/multitenant_app_registration.png|Azure AD App registration]]
+       [[/images/multitenant_app_registration.png|Azure AD App registration]]
 
 3.  Click on the "Register" button.
 
 4.  When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-    [[/Images/botRegistrationOverview.png|Azure AD Overview page]]
+    [[/images/botRegistrationOverview.png|Azure AD Overview page]]
 
 5.  On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description (Name of the secret) for the secret and select an expiry time (As per the requirement). Click "Add".
 
-[[/Images/multitenant_app_secret.png|Azure AD Overview page]]
+[[/images/multitenant_app_secret.PNG|Azure AD Overview page]]
 
 6.  Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -62,7 +62,7 @@ We recommend that you copy these values into a text file, using an application l
 
 3.  Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
     
-    [[/Images/CustomDeployment.png|Deploy to Azure]]
+    [[/images/CustomDeployment.png|Deploy to Azure]]
 
 4.  Select a subscription and resource group.
 
@@ -94,7 +94,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 10. Click on "Review+Create" to start the deployment.It will validate the parameters provided in the template .Once the validation is passed,click on create to start the deployment.
 
-   [[/Images/Validationpassed.png|Deploy to Azure]]
+   [[/images/Validationpassed.png|Deploy to Azure]]
 
 11.  Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
 
@@ -103,7 +103,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 -   BotId - This is the Microsoft Application ID for the Scrum Status Bot.
 -   AppDomain - This is the base domain for the Scrum Status Bot.
  
-    [[/Images/output.png|Deploy to Azure]]
+    [[/images/output.png|Deploy to Azure]]
 
 **Step 3: Create the Teams app packages**
 
@@ -118,11 +118,11 @@ Create Teams app package: to install in group chat.
 -   developer.privacyUrl
 -   developer.termsOfUseUrl
 
-3.  Change the <> placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
+3.  Change the `<<botId>>` placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
 
-4.  In the "validDomains" section, replace the <> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "scrumstatusbot" as the base name, change the placeholder to scrumstatusbot.azurewebsites.net.
+4.  In the "validDomains" section, replace the `<<appDomain>>` with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "scrumstatusbot" as the base name, change the placeholder to scrumstatusbot.azurewebsites.net. Please ensure to not add https:// in valid domains.
 
-   [[/Images/ManifestUI.png|Manifest]]
+   [[/images/ManifestUI.png|Manifest]]
 
 5.  Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
 
